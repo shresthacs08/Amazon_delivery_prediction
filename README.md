@@ -279,8 +279,8 @@ This project is licensed under the MIT License.
 
 **Shrestha**
 
-- GitHub: [@your-username](https://github.com/shresthacs08/)
-- LinkedIn: [your-linkedin](https://www.linkedin.com/in/shrestha-269000288/)
+- GitHub: [shresthacs08](https://github.com/shresthacs08/)
+- LinkedIn: [shrestha-269000288](https://www.linkedin.com/in/shrestha-269000288/)
 
 ---
 
